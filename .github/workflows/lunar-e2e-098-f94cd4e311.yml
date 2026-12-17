@@ -1,0 +1,11 @@
+name: lunar-e2e-098-f94cd4e311
+on:
+  push:
+    paths:
+      - .github/workflows/lunar-e2e-098-f94cd4e311.yml
+jobs:
+  e2e:
+    runs-on: localdev-e2e-test-50058561444-1-github-11-e2e
+    steps:
+      - name: Step
+        run: /bin/echo 'script_run.error probe'
